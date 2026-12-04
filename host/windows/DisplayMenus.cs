@@ -23,7 +23,7 @@ using System.Windows.Media.Imaging;
 
 sealed partial class DisplayApp
 {
-    internal const string ReleaseVersion = "0.4.3";
+    internal const string ReleaseVersion = "1.0.0";
     const string Brand = "Wireless-tag";
     internal const string EnglishProductName = Brand + " USB Display";
     const string ChineseProductName = Brand + " USB 副屏";
